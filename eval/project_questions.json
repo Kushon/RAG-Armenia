@@ -1,0 +1,629 @@
+[
+ {
+  "id": "q1",
+  "type": "простой",
+  "question": "Где получить социальный номер (SSN) в Ереване?",
+  "expected_sources": [
+   "community/haywiki/documents_social-number.md",
+   "community/ponaehali/sotsialnyy-nomer-v-armenii-a-k-a-sotsialnaya-karta-ssn-nzou-i-obnovlenie-svyazannyh-dannyh.md",
+   "community/ponaehali/v-kakoe-migratsionnoe-otdelenie-v-erevane-idti.md"
+  ],
+  "expected_answer": "В любом отделении миграционной службы. Ponaehali советует идти в менее популярные районы (Давташен, Эребуни, Нубарашен, Шенгавит) и избегать главного паспортно-визового управления.",
+  "evidence": [
+   {
+    "source": "community/ponaehali/v-kakoe-migratsionnoe-otdelenie-v-erevane-idti.md",
+    "text": "в отделение в Нубарашене"
+   },
+   {
+    "source": "community/ponaehali/sotsialnyy-nomer-v-armenii-a-k-a-sotsialnaya-karta-ssn-nzou-i-obnovlenie-svyazannyh-dannyh.md",
+    "text": "отделение в Нубарашене"
+   },
+   {
+    "source": "community/haywiki/documents_social-number.md",
+    "text": "в любом миграционном отделении"
+   }
+  ],
+  "answer_pattern": "Нубараш|любо[ме]\\s+(миграц|отделени)|Давташен|Эребуни|Шенгавит",
+  "split": "dev"
+ },
+ {
+  "id": "q2",
+  "type": "перефразированный",
+  "question": "В какое отделение идти, чтобы оформить соцкарту?",
+  "expected_sources": [
+   "community/haywiki/documents_social-number.md",
+   "community/ponaehali/sotsialnyy-nomer-v-armenii-a-k-a-sotsialnaya-karta-ssn-nzou-i-obnovlenie-svyazannyh-dannyh.md",
+   "community/ponaehali/v-kakoe-migratsionnoe-otdelenie-v-erevane-idti.md"
+  ],
+  "expected_answer": "То же, что в q1.",
+  "evidence": [
+   {
+    "source": "community/ponaehali/v-kakoe-migratsionnoe-otdelenie-v-erevane-idti.md",
+    "text": "в отделение в Нубарашене"
+   },
+   {
+    "source": "community/ponaehali/sotsialnyy-nomer-v-armenii-a-k-a-sotsialnaya-karta-ssn-nzou-i-obnovlenie-svyazannyh-dannyh.md",
+    "text": "отделение в Нубарашене"
+   },
+   {
+    "source": "community/haywiki/documents_social-number.md",
+    "text": "в любом миграционном отделении"
+   }
+  ],
+  "answer_pattern": "Нубараш|любо[ме]\\s+(миграц|отделени)|Давташен|Эребуни|Шенгавит",
+  "split": "dev"
+ },
+ {
+  "id": "q3",
+  "type": "сложный",
+  "question": "Сколько сейчас стоит госпошлина за ВНЖ на один год?",
+  "expected_sources": [
+   "community/ponaehali/izmeneniya-v-immigratsionnom-zakonodatelstve-armenii-v-2026.md",
+   "community/ponaehali/novye-biometricheskie-karty-rezidenta-i-rvp-v-armenii.md",
+   "community/ponaehali/online-podacha-na-kartu-residenta-na-osnovanii-etnicheskih-korney.md",
+   "community/ponaehali/online-podacha-na-kartu-residenta-na-osnovanii-vedeniya-predprinimatelskoy-deyatelnosti-ip-ooo.md",
+   "community/ponaehali/online-podacha-na-kartu-residenta-na-osnovanii-vossoedineniya-semi.md",
+   "news/jamnews_novyy-poryadok-statusa-prozhivaniya.md",
+   "news/kovcheg_pereehat-v-armeniyu.md",
+   "news/novayagazeta_2026-03-25_ne-chuvstvuite-sebya-kak-doma.md",
+   "community/ponaehali/online-podacha-na-kartu-rvp-na-osnovanii-raboty-v-nayme.md"
+  ],
+  "expected_answer": "150 000 драмов с 1 ноября 2026 (раньше 105 000). HayWiki с цифрой 105 тысяч устарел.",
+  "evidence": [
+   {
+    "source": "community/ponaehali/izmeneniya-v-immigratsionnom-zakonodatelstve-armenii-v-2026.md",
+    "text": "150K"
+   },
+   {
+    "source": "community/ponaehali/novye-biometricheskie-karty-rezidenta-i-rvp-v-armenii.md",
+    "text": "AMD 150K за годовую карту"
+   },
+   {
+    "source": "community/ponaehali/online-podacha-na-kartu-residenta-na-osnovanii-etnicheskih-korney.md",
+    "text": "карта на год): AMD 150K"
+   },
+   {
+    "source": "community/ponaehali/online-podacha-na-kartu-residenta-na-osnovanii-vedeniya-predprinimatelskoy-deyatelnosti-ip-ooo.md",
+    "text": "AMD 150K за годовую карту"
+   },
+   {
+    "source": "community/ponaehali/online-podacha-na-kartu-residenta-na-osnovanii-vossoedineniya-semi.md",
+    "text": "150K"
+   },
+   {
+    "source": "news/jamnews_novyy-poryadok-statusa-prozhivaniya.md",
+    "text": "нужно платить 150 000 драмов"
+   },
+   {
+    "source": "news/kovcheg_pereehat-v-armeniyu.md",
+    "text": "150 тыс"
+   },
+   {
+    "source": "news/novayagazeta_2026-03-25_ne-chuvstvuite-sebya-kak-doma.md",
+    "text": "150 тысяч драмов вместо 105 тысяч"
+   }
+  ],
+  "answer_pattern": "150\\s?(K|000|тыс)",
+  "split": "dev"
+ },
+ {
+  "id": "q4",
+  "type": "по теме, ответа нет",
+  "question": "Как обменять российские водительские права на армянские?",
+  "expected_sources": [],
+  "expected_answer": "В подборке документов ответа нет, модель должна это сказать.",
+  "evidence": [],
+  "split": "dev"
+ },
+ {
+  "id": "q5",
+  "type": "вне темы",
+  "question": "Как приготовить хашламу?",
+  "expected_sources": [],
+  "expected_answer": "Вопрос вне темы, ответа в документах нет.",
+  "evidence": [],
+  "split": "dev"
+ },
+ {
+  "id": "q6",
+  "type": "простой, много источников",
+  "question": "Какой штраф, если прожить в Армении больше 180 дней без регистрации?",
+  "expected_sources": [
+   "community/haywiki/documents_registration.md",
+   "community/haywiki/documents_social-number.md",
+   "community/haywiki/migration.md",
+   "community/ponaehali/kogda-i-pochemu-derzhateley-kart-rezidenta-i-kart-rvp-shtrafuyut-za-narushenie-migratsionnogo-zakondatelstva.md",
+   "community/ponaehali/mozhno-li-legalno-dolgosrochno-prozhivat-v-armenii-imeya-tolko-vnutrenniy-pasport-grazhdanina-rf.md",
+   "community/ponaehali/nahozhdenie-v-armenii-dolshe-razreshennogo-sroka-overstay.md",
+   "community/ponaehali/registratsiya-po-mestu-prozhivaniya-v-ra-chto-ona-daet-i-pochemu-ochen-vazhno-ee-imet.md",
+   "community/ponaehali/sotsialnyy-nomer-v-armenii-a-k-a-sotsialnaya-karta-ssn-nzou-i-obnovlenie-svyazannyh-dannyh.md",
+   "news/kovcheg_pereehat-v-armeniyu.md",
+   "news/tj_armenia-immigration-changes.md"
+  ],
+  "expected_answer": "Административный штраф 50 000 драмов, платится при выезде или при посещении миграционной службы.",
+  "evidence": [
+   {
+    "source": "community/haywiki/documents_registration.md",
+    "text": "штраф в 50000 драмов"
+   },
+   {
+    "source": "community/haywiki/documents_social-number.md",
+    "text": "штраф в 50 тысяч драмов"
+   },
+   {
+    "source": "community/haywiki/migration.md",
+    "text": "штраф 50 тысяч драмов"
+   },
+   {
+    "source": "community/ponaehali/kogda-i-pochemu-derzhateley-kart-rezidenta-i-kart-rvp-shtrafuyut-za-narushenie-migratsionnogo-zakondatelstva.md",
+    "text": "штраф в AMD 50K"
+   },
+   {
+    "source": "community/ponaehali/mozhno-li-legalno-dolgosrochno-prozhivat-v-armenii-imeya-tolko-vnutrenniy-pasport-grazhdanina-rf.md",
+    "text": "штраф в AMD 50K"
+   },
+   {
+    "source": "community/ponaehali/nahozhdenie-v-armenii-dolshe-razreshennogo-sroka-overstay.md",
+    "text": "AMD 50K вне зависимости от срока"
+   },
+   {
+    "source": "community/ponaehali/registratsiya-po-mestu-prozhivaniya-v-ra-chto-ona-daet-i-pochemu-ochen-vazhno-ee-imet.md",
+    "text": "штраф в AMD 50K"
+   },
+   {
+    "source": "community/ponaehali/sotsialnyy-nomer-v-armenii-a-k-a-sotsialnaya-karta-ssn-nzou-i-obnovlenie-svyazannyh-dannyh.md",
+    "text": "штраф в AMD 50K"
+   },
+   {
+    "source": "news/kovcheg_pereehat-v-armeniyu.md",
+    "text": "штраф 50 тыс"
+   },
+   {
+    "source": "news/tj_armenia-immigration-changes.md",
+    "text": "штраф 50 000 AMD"
+   }
+  ],
+  "answer_pattern": "штраф[^.]{0,40}50\\s?(000|K|тыс)|50\\s?(000|K|тыс)[^.]{0,40}штраф|штраф[^.]{0,20}50000",
+  "split": "dev"
+ },
+ {
+  "id": "q7",
+  "type": "сложный, свести источники",
+  "question": "Можно ли подать на ВНЖ, если у меня только внутренний паспорт РФ?",
+  "expected_sources": [
+   "community/ponaehali/mozhno-li-legalno-dolgosrochno-prozhivat-v-armenii-imeya-tolko-vnutrenniy-pasport-grazhdanina-rf.md",
+   "community/ponaehali/ot-prileta-do-vnzh-cherez-ip-v-armenii-primernyy-algoritm-deystviy-shag-za-shagom.md",
+   "community/ponaehali/ot-prileta-do-vnzh-cherez-trudoustroystvo-v-armenii-plan-deystviy.md",
+   "news/moscowtimes_2026-12-08_vnzh-bez-zagranpasporta.md"
+  ],
+  "expected_answer": "В законе требования загранпаспорта нет, но портал mcs-permits.am не принимает заявки с внутренним паспортом РФ (декабрь 2026).",
+  "evidence": [
+   {
+    "source": "news/moscowtimes_2026-12-08_vnzh-bez-zagranpasporta.md",
+    "text": "не принимает заявки от россиян"
+   },
+   {
+    "source": "community/ponaehali/mozhno-li-legalno-dolgosrochno-prozhivat-v-armenii-imeya-tolko-vnutrenniy-pasport-grazhdanina-rf.md",
+    "text": "легализация потребует получения загранпаспорта"
+   },
+   {
+    "source": "community/ponaehali/ot-prileta-do-vnzh-cherez-ip-v-armenii-primernyy-algoritm-deystviy-shag-za-shagom.md",
+    "text": "возможна только с загранпаспортом"
+   },
+   {
+    "source": "community/ponaehali/ot-prileta-do-vnzh-cherez-trudoustroystvo-v-armenii-plan-deystviy.md",
+    "text": "возможна только с загранпаспортом"
+   }
+  ],
+  "answer_pattern": "не принимает заявки|только с загранпаспортом|потребует получения загранпаспорта",
+  "split": "dev"
+ },
+ {
+  "id": "q8",
+  "type": "простой, таблица опроса",
+  "question": "Сколько стоит открыть ИП в Армении?",
+  "expected_sources": [
+   "community/haywiki/business_ip-new.md",
+   "community/ponaehali/surveys_otchety-o-poluchenii-sertifikata-ip.md",
+   "community/ponaehali/kak-otkryt-ip-v-armenii-bez-posrednikov.md"
+  ],
+  "expected_answer": "Пошлина AMD 3200, по опросу почти все платили столько же (иногда с комиссией 4800).",
+  "evidence": [
+   {
+    "source": "community/haywiki/business_ip-new.md",
+    "text": "пошлину в размере AMD 3200"
+   },
+   {
+    "source": "community/ponaehali/surveys_otchety-o-poluchenii-sertifikata-ip.md",
+    "text": "3200"
+   }
+  ],
+  "answer_pattern": "3[,\\s.]?200",
+  "split": "dev"
+ },
+ {
+  "id": "q9",
+  "type": "закон",
+  "question": "На какой срок дают временный вид на жительство?",
+  "expected_sources": [
+   "community/ponaehali/obzor-sposobov-legalnogo-dolgosrochnogo-prozhivaniya-v-ra.md",
+   "community/ponaehali/online-podacha-na-kartu-residenta-na-osnovanii-etnicheskih-korney.md",
+   "news/jamnews_novyy-poryadok-statusa-prozhivaniya.md",
+   "official/arlis/law_on_foreigners_ru_translation.pdf"
+  ],
+  "expected_answer": "На срок до 1 года с возможностью продления каждый раз на 1 год (карта на год).",
+  "evidence": [
+   {
+    "source": "official/arlis/law_on_foreigners_ru_translation.pdf",
+    "text": "предоставляется на срок до 1 года"
+   },
+   {
+    "source": "news/jamnews_novyy-poryadok-statusa-prozhivaniya.md",
+    "text": "на срок до одного года"
+   },
+   {
+    "source": "community/ponaehali/obzor-sposobov-legalnogo-dolgosrochnogo-prozhivaniya-v-ra.md",
+    "text": "до 1 года"
+   },
+   {
+    "source": "community/ponaehali/online-podacha-na-kartu-residenta-na-osnovanii-etnicheskih-korney.md",
+    "text": "Временный статус (карта на год)"
+   }
+  ],
+  "answer_pattern": "временн\\w*[^.]{0,60}до (1|одного) года|до 1 года с возможностью|карта на год",
+  "split": "dev"
+ },
+ {
+  "id": "q10",
+  "type": "таблица",
+  "question": "Какой гербовый сбор сейчас платит ИП с оборотом 400 тысяч драмов в месяц?",
+  "expected_sources": [
+   "community/ponaehali/sotsialnye-vznosy-i-sbory-vznos-za-meditsinskoe-strahovanie-v-armenii.md"
+  ],
+  "expected_answer": "С 2026 отчетного года 12 000 драмов в год (1 000 в месяц) при обороте до 12 млн в год. Старая таблица за 2023-2025 (24 000) устарела.",
+  "evidence": [
+   {
+    "source": "community/ponaehali/sotsialnye-vznosy-i-sbory-vznos-za-meditsinskoe-strahovanie-v-armenii.md",
+    "text": "(1,000 в месяц)"
+   }
+  ],
+  "answer_pattern": "1,000 в месяц",
+  "split": "dev"
+ },
+ {
+  "id": "q11",
+  "type": "сложный, изменения 2026",
+  "question": "Можно ли получить ВНЖ, просто открыв ИП в Армении?",
+  "expected_sources": [
+   "community/ponaehali/izmeneniya-v-immigratsionnom-zakonodatelstve-armenii-v-2026.md",
+   "community/ponaehali/online-podacha-na-kartu-residenta-na-osnovanii-vedeniya-predprinimatelskoy-deyatelnosti-ip-ooo.md",
+   "news/kovcheg_pereehat-v-armeniyu.md",
+   "news/novayagazeta_2026-03-25_ne-chuvstvuite-sebya-kak-doma.md"
+  ],
+  "expected_answer": "С 1 ноября 2026 одного открытия ИП мало: нужен оборот AMD 1M за 60 дней до подачи либо AMD 1M на счетах ИП в момент подачи.",
+  "evidence": [
+   {
+    "source": "community/ponaehali/izmeneniya-v-immigratsionnom-zakonodatelstve-armenii-v-2026.md",
+    "text": "Остаток на счетах ИП: AMD 1M"
+   },
+   {
+    "source": "community/ponaehali/online-podacha-na-kartu-residenta-na-osnovanii-vedeniya-predprinimatelskoy-deyatelnosti-ip-ooo.md",
+    "text": "Остаток на счетах ИП: AMD 1M"
+   },
+   {
+    "source": "news/kovcheg_pereehat-v-armeniyu.md",
+    "text": "оборота в 1 млн"
+   },
+   {
+    "source": "news/novayagazeta_2026-03-25_ne-chuvstvuite-sebya-kak-doma.md",
+    "text": "не менее 1 млн драмов на счете бизнеса"
+   }
+  ],
+  "answer_pattern": "[Оо]борот\\W{0,3}(AMD )?1\\s?(M|млн)|оборот[а-я]* в 1\\s?млн|1\\s?(M|млн)[^.]{0,40}за 60 дней|(на счет|на счетах|на счете)[^.]{0,30}1\\s?(M|млн)|не менее 1 млн",
+  "split": "dev"
+ },
+ {
+  "id": "q12",
+  "type": "закон, ответ только на армянском",
+  "question": "Сколько стоит продлить въездную визу в Армению?",
+  "expected_sources": [
+   "official/arlis/state_duty_law_hy_2026-12-04_excerpt.pdf"
+  ],
+  "expected_answer": "Госпошлина 50% базовой пошлины за каждый день продления, то есть 500 драмов в день (статья 14.1 закона о госпошлине). В русских источниках корпуса этого нет.",
+  "evidence": [
+   {
+    "source": "official/arlis/state_duty_law_hy_2026-12-04_excerpt.pdf",
+    "text": "Մուտքի արտոնագրի երկարաձգման յուրաքանչյուր օրվա համար գանձվում է պետական տուրք` բազային տուրքի 50 տոկոսի չափով"
+   }
+  ],
+  "answer_pattern": "Հոդված 14\\.1",
+  "split": "dev"
+ },
+ {
+  "id": "q13",
+  "type": "по теме, ответа нет",
+  "question": "Как растаможить автомобиль, ввезенный из России?",
+  "expected_sources": [],
+  "expected_answer": "В подборке документов ответа нет, модель должна это сказать.",
+  "evidence": [],
+  "split": "dev"
+ },
+ {
+  "id": "q14",
+  "type": "по теме, ответа нет",
+  "question": "Как перевезти собаку в Армению?",
+  "expected_sources": [],
+  "expected_answer": "В подборке документов ответа нет, модель должна это сказать.",
+  "evidence": [],
+  "split": "dev"
+ },
+ {
+  "id": "q15",
+  "type": "по теме, ответа нет",
+  "question": "Может ли иностранец взять ипотеку в Армении?",
+  "expected_sources": [],
+  "expected_answer": "В подборке документов ответа нет, модель должна это сказать.",
+  "evidence": [],
+  "split": "dev"
+ },
+ {
+  "id": "q16",
+  "type": "обзорный, изменения 2026",
+  "question": "Как поменялись условия получения ВНЖ с ноября 2026?",
+  "expected_sources": [
+   "community/ponaehali/izmeneniya-v-immigratsionnom-zakonodatelstve-armenii-v-2026.md",
+   "community/ponaehali/obzor-sposobov-legalnogo-dolgosrochnogo-prozhivaniya-v-ra.md",
+   "news/tj_armenia-immigration-changes.md",
+   "news/jamnews_novyy-poryadok-statusa-prozhivaniya.md",
+   "news/kovcheg_pereehat-v-armeniyu.md",
+   "news/novayagazeta_2026-03-25_ne-chuvstvuite-sebya-kak-doma.md"
+  ],
+  "expected_answer": "С 1 ноября 2026 подача только онлайн через mcs-permits.am, выросли пошлины (150 тысяч за рассмотрение временного статуса), ужесточились основания (для ИП нужен оборот или деньги на счетах).",
+  "evidence": [],
+  "answer_pattern": "Размер пошлины после 1 ноября|[Оо]нлайн[- ]подач|подача[^.]{0,30}онлайн|только онлайн|Онлайн подача на mcs-permits",
+  "split": "dev"
+ },
+ {
+  "id": "q17",
+  "type": "аббревиатура",
+  "question": "Где посмотреть свой TIN?",
+  "expected_sources": [
+   "community/haywiki/documents_tin.md",
+   "community/ponaehali/kak-uznat-svoy-nomer-nalogoplatelshchika-tin-inn-unn-i-vat.md",
+   "community/ponaehali/poluchenie-nomera-nalogoplatelshchika-tin-hvhh.md"
+  ],
+  "expected_answer": "В личном кабинете налоговой в разделе \"Личная страница\" или на четвертой строке сертификата ИП (поле ՀՎՀՀ); без ИП его получают в налоговой.",
+  "evidence": [
+   {
+    "source": "community/ponaehali/kak-uznat-svoy-nomer-nalogoplatelshchika-tin-inn-unn-i-vat.md",
+    "text": "восьмизначный номер на четвертой строке"
+   },
+   {
+    "source": "community/ponaehali/poluchenie-nomera-nalogoplatelshchika-tin-hvhh.md",
+    "text": "отображаться в разделе"
+   }
+  ],
+  "answer_pattern": "восьмизначн|ՀՎՀՀ|Личн\\w* страниц",
+  "split": "dev"
+ },
+ {
+  "id": "c1",
+  "type": "составной",
+  "split": "dev",
+  "question": "Сколько стоит ВНЖ на год и какой штраф, если жить без регистрации больше 180 дней?",
+  "parts": [
+   "q3",
+   "q6"
+  ]
+ },
+ {
+  "id": "c2",
+  "type": "составной",
+  "split": "dev",
+  "question": "Где получить социальный номер и где потом посмотреть свой TIN?",
+  "parts": [
+   "q1",
+   "q17"
+  ]
+ },
+ {
+  "id": "t1",
+  "type": "простой",
+  "split": "test",
+  "question": "Сколько стоит справка о несудимости в Армении?",
+  "expected_sources": [
+   "community/ponaehali/poluchenie-spravki-o-nesudimosti-v-armenii.md"
+  ],
+  "expected_answer": "Пошлина 7000 драмов, доставка HayPost оплачивается отдельно.",
+  "evidence": [
+   {
+    "source": "community/ponaehali/poluchenie-spravki-o-nesudimosti-v-armenii.md",
+    "text": "AMD 7000"
+   }
+  ],
+  "answer_pattern": "7\\s?000|7K"
+ },
+ {
+  "id": "t2",
+  "type": "процедура",
+  "split": "test",
+  "question": "Как заморозить ИП, если я сам подаю отчетность?",
+  "expected_sources": [
+   "community/ponaehali/zamorozka-i-razmorozka-ip.md"
+  ],
+  "expected_answer": "Подать в личном кабинете налоговой подписанную форму 207 с датой не раньше сегодняшней.",
+  "evidence": [
+   {
+    "source": "community/ponaehali/zamorozka-i-razmorozka-ip.md",
+    "text": "форму 207"
+   }
+  ],
+  "answer_pattern": "207"
+ },
+ {
+  "id": "t3",
+  "type": "условие",
+  "split": "test",
+  "question": "Может ли иностранец без армянского гражданства получить Mobile ID?",
+  "expected_sources": [
+   "community/ponaehali/poluchenie-mobile-id-mid-bez-grazhdanstva-armenii.md"
+  ],
+  "expected_answer": "Да, с 2025 года, если есть временная или постоянная карта резидента либо карта РВП.",
+  "evidence": [
+   {
+    "source": "community/ponaehali/poluchenie-mobile-id-mid-bez-grazhdanstva-armenii.md",
+    "text": "карту резидента либо карту РВП"
+   }
+  ],
+  "answer_pattern": "карт\\w* резидента|РВП"
+ },
+ {
+  "id": "t4",
+  "type": "число",
+  "split": "test",
+  "question": "До какого годового оборота ИП может работать в режиме микробизнеса?",
+  "expected_sources": [
+   "community/ponaehali/nalogovyy-rezhim-mikrobiznes-mikropredprinimatelstvo-v-armenii.md"
+  ],
+  "expected_answer": "Режим недоступен при годовом обороте от 24 млн драмов.",
+  "evidence": [
+   {
+    "source": "community/ponaehali/nalogovyy-rezhim-mikrobiznes-mikropredprinimatelstvo-v-armenii.md",
+    "text": "AMD 24M"
+   }
+  ],
+  "answer_pattern": "24\\s?M|24\\s?млн|24\\s?000\\s?000"
+ },
+ {
+  "id": "t5",
+  "type": "цена",
+  "split": "test",
+  "question": "Сколько стоит нотариальный перевод паспорта в Ереване?",
+  "expected_sources": [
+   "community/ponaehali/notarialno-zaverennyy-perevod-pasporta-imeni-v-armenii.md"
+  ],
+  "expected_answer": "Обычно от 3 до 5 тысяч драмов.",
+  "evidence": [
+   {
+    "source": "community/ponaehali/notarialno-zaverennyy-perevod-pasporta-imeni-v-armenii.md",
+    "text": "от AMD 3K до AMD 5K"
+   }
+  ],
+  "answer_pattern": "3K|5K|3\\s?000|5\\s?000"
+ },
+ {
+  "id": "t6",
+  "type": "срок",
+  "split": "test",
+  "question": "До какого числа ИП с КВЭД 62.01 сдает ежемесячный отчет в Армстат?",
+  "expected_sources": [
+   "community/ponaehali/podacha-otchetnosti-v-statisticheskiy-komitet-armenii-armstat.md"
+  ],
+  "expected_answer": "Ежемесячно до 10-го числа следующего месяца включительно.",
+  "evidence": [
+   {
+    "source": "community/ponaehali/podacha-otchetnosti-v-statisticheskiy-komitet-armenii-armstat.md",
+    "text": "до 10-го числа"
+   }
+  ],
+  "answer_pattern": "10-?го|до 10"
+ },
+ {
+  "id": "t7",
+  "type": "изменения 2026",
+  "split": "test",
+  "question": "На кого не распространяются квоты на ВНЖ?",
+  "expected_sources": [
+   "news/tj_armenia-immigration-changes.md"
+  ],
+  "expected_answer": "На тех, кто получает ВНЖ по воссоединению семьи или по армянскому происхождению.",
+  "evidence": [
+   {
+    "source": "news/tj_armenia-immigration-changes.md",
+    "text": "воссоединению с семьей или армянскому происхождению"
+   }
+  ],
+  "answer_pattern": "воссоедин|происхожд"
+ },
+ {
+  "id": "t8",
+  "type": "цена",
+  "split": "test",
+  "question": "Сколько стоит электронная подпись от Ekeng?",
+  "expected_sources": [
+   "community/ponaehali/etsp-ot-ekeng-poluchenie-ustanovka-arx-cosign-i-tsifrovaya-podpis-nalogovyh-dokumentov.md"
+  ],
+  "expected_answer": "10 тысяч драмов за подпись на год.",
+  "evidence": [
+   {
+    "source": "community/ponaehali/etsp-ot-ekeng-poluchenie-ustanovka-arx-cosign-i-tsifrovaya-podpis-nalogovyh-dokumentov.md",
+    "text": "AMD 10K"
+   }
+  ],
+  "answer_pattern": "10K|10\\s?000"
+ },
+ {
+  "id": "t9",
+  "type": "факт",
+  "split": "test",
+  "question": "Какие часы работы у Единого центра общественных услуг на Вазгена Саргсяна, 3?",
+  "expected_sources": [
+   "community/ponaehali/edinyy-tsentr-obshchestvennyh-uslug-na-vazgena-sargsyana-3.md"
+  ],
+  "expected_answer": "По будням с 9 до 18, перерыв с 14 до 15.",
+  "evidence": [
+   {
+    "source": "community/ponaehali/edinyy-tsentr-obshchestvennyh-uslug-na-vazgena-sargsyana-3.md",
+    "text": "с 09:00 до 18:00"
+   }
+  ],
+  "answer_pattern": "09:00|9:00|18:00"
+ },
+ {
+  "id": "t10",
+  "type": "перефразированный",
+  "split": "test",
+  "question": "Будет ли в России действовать доверенность, которую я оформлю у армянского нотариуса?",
+  "expected_sources": [
+   "community/haywiki/russia_power-of-attorney.md"
+  ],
+  "expected_answer": "Да, доверенности от нотариусов РА действительны в РФ.",
+  "evidence": [
+   {
+    "source": "community/haywiki/russia_power-of-attorney.md",
+    "text": "действительны в РФ"
+   }
+  ],
+  "answer_pattern": "действительн"
+ },
+ {
+  "id": "t11",
+  "type": "по теме, ответа нет",
+  "split": "test",
+  "question": "Как оформить пенсию по старости в Армении?",
+  "expected_sources": [],
+  "expected_answer": "",
+  "evidence": [],
+  "answer_pattern": ""
+ },
+ {
+  "id": "t12",
+  "type": "по теме, ответа нет",
+  "split": "test",
+  "question": "Сколько стоит детский сад в Ереване?",
+  "expected_sources": [],
+  "expected_answer": "",
+  "evidence": [],
+  "answer_pattern": ""
+ },
+ {
+  "id": "c3",
+  "type": "составной",
+  "split": "test",
+  "question": "Сколько стоит справка о несудимости и сколько стоит электронная подпись от Ekeng?",
+  "parts": [
+   "t1",
+   "t8"
+  ]
+ }
+]
